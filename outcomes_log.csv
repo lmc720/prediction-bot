@@ -405,3 +405,18 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-11-27T18:33:48.723635,6UIALAqhI6,NFL: Will Chicago Bears beat Detroit Lions by 3 or more points? ⌐■_■,0.46000000000000035,YES,auto-detected
 2026-11-27T18:33:48.893175,C5Zl5hPPRt,NFL: Will Buffalo Bills beat Kansas City Chiefs by 3 or more points? ⌐■_■,0.5500000000000003,YES,auto-detected
 2026-11-27T18:33:51.946334,R0PgzpS5qP,NFL: Will Dallas Cowboys beat Philadelphia Eagles by 4 or more points? ⌐■_■,0.68,NO,auto-detected
+2026-11-28T17:14:59.706717,ccRLLO8C9L,NBA: Will the Boston Celtics beat the Atlanta Hawks by 10 or more points? ⌐■_■,0.47999999999999976,NO,auto-detected
+2026-11-28T17:15:00.447167,n85zgUd58O,Will any game during week 12 of the 2026 NFL season end in a scorigami?,0.99,YES,auto-detected
+2026-11-28T17:15:01.327179,QZR6hIhPnE,NBA: Will the LA Clippers beat the New Orleans Pelicans by 4 or more points? ⌐■_■,0.5000000000000002,CANCEL,auto-detected
+2026-11-28T17:15:02.161574,Z6cpIEyENN,"Will there be a Scorigami in weeks 12, 13, or 14 of the NFL Season?",0.4524886877828055,YES,auto-detected
+2026-11-28T17:15:03.685060,RCt8I8P268,NFL: Will Denver Broncos beat Pittsburgh Steelers by 3 or more points? ⌐■_■,0.6399999999999999,NO,auto-detected
+2026-11-28T17:15:04.329990,P2IQdS9uQd,NBA: Will the Minnesota Timberwolves beat the Memphis Grizzlies by 5 or more points? ⌐■_■,0.43000000000000016,NO,auto-detected
+2026-11-28T17:15:11.876578,E58sE8gdRR,NBA: Will the Phoenix Suns beat the Dallas Mavericks by 3 or more points? ⌐■_■,0.5100000000000001,NO,auto-detected
+2026-11-28T17:15:12.355496,yZhz2ALRON,NBA: Will the New York Knicks beat the Miami Heat by 4 or more points? ⌐■_■,0.4599999999999999,NO,auto-detected
+2026-11-28T17:15:13.215761,Eg2zEPhp9L,NBA: Will the Denver Nuggets beat the Utah Jazz by 11 or more points? ⌐■_■,0.45999999999999996,YES,auto-detected
+2026-11-28T17:15:13.302650,ppPpUtcdyc,NBA: Will the Portland Trail Blazers beat the Golden State Warriors by 10 or more points? ⌐■_■,0.41999999999999993,YES,auto-detected
+2026-11-28T17:15:16.214325,LPAE6PQ5y8,EPL: Will Nottingham Forest beat Chelsea OR will there be at least 1 red card? ⌐■_■,0.5377921426681888,YES,auto-detected
+2026-11-28T17:15:18.067440,NzPEydd8ht,NBA: Will the Philadelphia 76ers beat the Indiana Pacers by 3 or more points? ⌐■_■,0.5299999999999999,YES,auto-detected
+2026-11-28T17:15:18.457901,R9uuIULlOl,NBA: Will the San Antonio Spurs beat the Los Angeles Lakers by 6 or more points? ⌐■_■,0.5300000000000001,NO,auto-detected
+2026-11-28T17:15:18.589087,uAl2udPtgN,NBA: Will the Toronto Raptors beat the Brooklyn Nets by 9 or more points? ⌐■_■,0.54,YES,auto-detected
+2026-11-28T17:15:22.551214,pPAcyLQCZn,NBA: Will the Detroit Pistons beat the Milwaukee Bucks by 10 or more points? ⌐■_■,0.5199999999999997,YES,auto-detected
