@@ -423,3 +423,16 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-11-29T17:16:59.673519,N50lplU699,EPL: Will Tottenham Hotspur F.C. defeat Sunderland A.F.C.? ⌐■_■,0.4579146919006632,YES,auto-detected
 2026-11-29T17:17:01.993351,LPthILAQpc,EPL: Will AFC Bournemouth defeat Fulham F.C.? ⌐■_■,0.40583079693361696,YES,auto-detected
 2026-11-29T17:17:03.918787,p9U0g8A0LL,EPL: Will Crystal Palace F.C. defeat Hull City A.F.C.? ⌐■_■,0.5067531117950204,NO,auto-detected
+2026-11-30T21:46:52.549109,L8Q2Q92ncg,NFL Week 12: Will the Washington Commanders beat the Arizona Cardinals by 7 or more points? ⌐■_■,0.4900000000000001,YES,auto-detected
+2026-11-30T21:46:54.632237,AOzNPgPhQO,Arsenal defeat Man city ?,0.5099000196039992,NO,auto-detected
+2026-11-30T21:46:54.753189,ULpARUSE52,NFL: Will Minnesota Vikings beat Atlanta Falcons by 7 or more points? ⌐■_■,0.5100000000000002,YES,auto-detected
+2026-11-30T21:46:56.022214,5nC96ctsSE,NFL Week 12: Will the New York Giants beat the Indianapolis Colts by 7 or more points? ⌐■_■,0.44000000000000006,NO,auto-detected
+2026-11-30T21:46:58.014922,0O8hp2sE89,NFL Week 12: Will the Cincinnati Bengals beat the New Orleans Saints by 10 or more points? ⌐■_■,0.5,YES,auto-detected
+2026-11-30T21:46:59.561892,gq9t0nEnyd,NBA: Will the San Antonio Spurs beat the Boston Celtics by 5 or more points? ⌐■_■,0.5049750012375624,YES,auto-detected
+2026-11-30T21:47:00.140131,Lp9tP0PNNp,NFL Week 12: Will the New England Patriots beat the Los Angeles Chargers by 2 or more points? ⌐■_■,0.5900000000000001,YES,auto-detected
+2026-11-30T21:47:04.749665,S25CyI5n6Q,NFL Week 12: Will the Jacksonville Jaguars beat the Tennessee Titans by 15 or more points?,0.45999999999999996,YES,auto-detected
+2026-11-30T21:47:05.475425,Ig5cEUs5Su,NFL Week 12: Will the New York Jets beat the Miami Dolphins by 4 or more points? ⌐■_■,0.5700000000000001,YES,auto-detected
+2026-11-30T21:47:05.728881,PQsAsCOnzu,NFL Week 12: Will the Cleveland Browns beat the Las Vegas Raiders by 5 or more points? ⌐■_■,0.54,NO,auto-detected
+2026-11-30T21:47:06.297083,tSpP9llLSE,NBA: Will the Miami Heat beat the Cleveland Cavaliers by 2 or more points? ⌐■_■,0.4983788893384131,YES,auto-detected
+2026-11-30T21:47:06.578349,L6ytuERLSS,NBA: Will the Minnesota Timberwolves beat the Sacramento Kings by 9 or more points? ⌐■_■,0.55,YES,auto-detected
+2026-11-30T21:47:06.696631,SAlQLPcZ6u,NFL Week 12: Will the San Francisco 49ers beat the Seattle Seahawks by 3 or more points? ⌐■_■,0.42,YES,auto-detected
