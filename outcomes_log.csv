@@ -436,3 +436,6 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-11-30T21:47:06.297083,tSpP9llLSE,NBA: Will the Miami Heat beat the Cleveland Cavaliers by 2 or more points? ⌐■_■,0.4983788893384131,YES,auto-detected
 2026-11-30T21:47:06.578349,L6ytuERLSS,NBA: Will the Minnesota Timberwolves beat the Sacramento Kings by 9 or more points? ⌐■_■,0.55,YES,auto-detected
 2026-11-30T21:47:06.696631,SAlQLPcZ6u,NFL Week 12: Will the San Francisco 49ers beat the Seattle Seahawks by 3 or more points? ⌐■_■,0.42,YES,auto-detected
+2026-12-02T06:18:06.492065,qhpZ2zlAIA,NFL Week 12: Will the Tampa Bay Buccaneers beat the Carolina Panthers by 3 or more points? ⌐■_■,0.58,NO,auto-detected
+2026-12-02T06:18:06.724293,8IpLsQU0Cu,NBA: Will the Detroit Pistons beat the Denver Nuggets by 2 or more points? ⌐■_■,0.49850224998990533,YES,auto-detected
+2026-12-02T06:18:13.341427,NU6NRZIzAc,EPL: Will Coventry City F.C. defeat Ipswich Town F.C.? ⌐■_■,0.43057050592034446,YES,auto-detected
