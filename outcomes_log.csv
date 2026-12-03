@@ -439,3 +439,7 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-02T06:18:06.492065,qhpZ2zlAIA,NFL Week 12: Will the Tampa Bay Buccaneers beat the Carolina Panthers by 3 or more points? ⌐■_■,0.58,NO,auto-detected
 2026-12-02T06:18:06.724293,8IpLsQU0Cu,NBA: Will the Detroit Pistons beat the Denver Nuggets by 2 or more points? ⌐■_■,0.49850224998990533,YES,auto-detected
 2026-12-02T06:18:13.341427,NU6NRZIzAc,EPL: Will Coventry City F.C. defeat Ipswich Town F.C.? ⌐■_■,0.43057050592034446,YES,auto-detected
+2026-12-03T10:49:17.117186,hU6zNlO6AU,EPL: Will Liverpool F.C. defeat Sunderland A.F.C. AND will there be 4 or fewer yellow cards AND no red cards? ⌐■_■,0.4600000000000001,YES,auto-detected
+2026-12-03T10:49:25.895393,8n05S0699O,EPL: Will Nottingham Forest F.C. defeat Hull City A.F.C.? ⌐■_■,0.5208725691716621,NO,auto-detected
+2026-12-03T10:49:36.422991,zINEZQCItz,EPL: Will Chelsea F.C. defeat Crystal Palace F.C. AND will there be 4 or fewer yellow cards AND no red cards? ⌐■_■,0.3423711584479219,YES,auto-detected
+2026-12-03T10:49:37.755181,2c02EIpEC0,EPL: Will Manchester City F.C. defeat Leeds United F.C.? ⌐■_■,0.6078356256466034,YES,auto-detected
