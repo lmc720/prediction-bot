@@ -443,3 +443,5 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-03T10:49:25.895393,8n05S0699O,EPL: Will Nottingham Forest F.C. defeat Hull City A.F.C.? ⌐■_■,0.5208725691716621,NO,auto-detected
 2026-12-03T10:49:36.422991,zINEZQCItz,EPL: Will Chelsea F.C. defeat Crystal Palace F.C. AND will there be 4 or fewer yellow cards AND no red cards? ⌐■_■,0.3423711584479219,YES,auto-detected
 2026-12-03T10:49:37.755181,2c02EIpEC0,EPL: Will Manchester City F.C. defeat Leeds United F.C.? ⌐■_■,0.6078356256466034,YES,auto-detected
+2026-12-04T17:32:12.524271,n6CctEPl82,EPL: Will Tottenham Hotspur F.C. defeat Fulham F.C.? ⌐■_■,0.57,NO,auto-detected
+2026-12-04T17:32:15.821649,nAQApA2gOy,NFL Week 13: Will the Kansas City Chiefs beat the Los Angeles Rams by 2 or more points? ⌐■_■,0.4899999999999998,YES,auto-detected
