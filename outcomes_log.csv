@@ -445,3 +445,7 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-03T10:49:37.755181,2c02EIpEC0,EPL: Will Manchester City F.C. defeat Leeds United F.C.? ⌐■_■,0.6078356256466034,YES,auto-detected
 2026-12-04T17:32:12.524271,n6CctEPl82,EPL: Will Tottenham Hotspur F.C. defeat Fulham F.C.? ⌐■_■,0.57,NO,auto-detected
 2026-12-04T17:32:15.821649,nAQApA2gOy,NFL Week 13: Will the Kansas City Chiefs beat the Los Angeles Rams by 2 or more points? ⌐■_■,0.4899999999999998,YES,auto-detected
+2026-12-05T17:36:27.963792,YkeCKASPvpClXKO4Snn0,Will Colin Kaepernick play in the NFL again before the end of 2026?,0.012062395295951388,NO,auto-detected
+2026-12-05T17:36:35.685376,EPTZgnn7G35WFaf6jULO,Will the NFL establish an American Football team in London that participates in a regular season game before EOY 2026?,0.017339527379330037,NO,auto-detected
+2026-12-05T17:36:37.876659,L9tSQdSEhu,NBA: Will San Antonio Spurs beat Dallas Mavericks by 9 or more points? ⌐■_■,0.49009998039600094,NO,auto-detected
+2026-12-05T17:36:40.110201,6K4VOSrdR44W8AFB2taR,Will Tom Brady play in an NFL game again before the end of 2026?,0.020942387150762336,NO,auto-detected
