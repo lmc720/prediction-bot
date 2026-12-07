@@ -451,3 +451,20 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-05T17:36:40.110201,6K4VOSrdR44W8AFB2taR,Will Tom Brady play in an NFL game again before the end of 2026?,0.020942387150762336,NO,auto-detected
 2026-12-06T17:32:58.271074,6ZuEtnuAs5,NBA: Will Boston Celtics beat Detroit Pistons by 6 or more points? ⌐■_■,0.5319132204557666,YES,auto-detected
 2026-12-06T17:33:04.211280,tLty0Odyg0,NBA: Will Portland Trail Blazers beat Memphis Grizzlies by 6 or more points? ⌐■_■,0.45977019459271273,NO,auto-detected
+2026-12-07T22:16:25.492729,nRLQz6lQC5,NFL Week 13: Will the Buffalo Bills beat the New England Patriots by 10 or more points? ⌐■_■,0.48000000000000004,NO,auto-detected
+2026-12-07T22:16:27.416780,u2Qn8Rpg25,NBA: Will New York Knicks beat Washington Wizards by 12 or more points? ⌐■_■,0.48205965010298346,NO,auto-detected
+2026-12-07T22:16:28.962392,gUnuP9yQ0P,NFL Week 13: Will the Philadelphia Eagles beat the Arizona Cardinals by 5 or more points? ⌐■_■,0.47,NO,auto-detected
+2026-12-07T22:16:29.748247,gpRt52suZS,NFL Week 13: Will the Cincinnati Bengals beat the Cleveland Browns by 7 or more points? ⌐■_■,0.5500000000000002,NO,auto-detected
+2026-12-07T22:16:30.708647,ph9hu5lLS2,NBA: Will Cleveland Cavaliers beat Orlando Magic by 4 or more points? ⌐■_■,0.36844345690869335,NO,auto-detected
+2026-12-07T22:16:31.563823,2yzhlO2N9P,NFL Week 13: Will the Detroit Lions beat the Atlanta Falcons by 6 or more points? ⌐■_■,0.55,YES,auto-detected
+2026-12-07T22:16:33.433810,s8lsZQqyqs,NBA: Will Houston Rockets beat Phoenix Suns by 10 or more points? ⌐■_■,0.5000049705736508,YES,auto-detected
+2026-12-07T22:16:34.355474,hucZlnctzn,NFL Week 13: Will the Tampa Bay Buccaneers beat the Los Angeles Chargers by 7 or more points? ⌐■_■,0.47,YES,auto-detected
+2026-12-07T22:16:35.414022,RNtZINgSqs,NFL Week 13: Will the Denver Broncos beat the Miami Dolphins by 16 or more points? ⌐■_■,0.6152820359167724,YES,auto-detected
+2026-12-07T22:16:37.066781,QNOS5Iy58P,NFL Week 13: Will the Minnesota Vikings beat the Carolina Panthers by 7 or more points? ⌐■_■,0.53,YES,auto-detected
+2026-12-07T22:16:39.707802,qEA2uuhAhc,NFL Week 13: Will the Green Bay Packers beat the New Orleans Saints by 7 or more points? ⌐■_■,0.4699999999999999,YES,auto-detected
+2026-12-07T22:16:40.711349,yRq289LZ5y,NFL Week 13: Will the Washington Commanders beat the Tennessee Titans by 5 or more points?,0.47,NO,auto-detected
+2026-12-07T22:16:41.102493,zSCSu2y0pq,NBA: Will Utah Jazz beat Milwaukee Bucks by 5 or more points? ⌐■_■,0.4000000000000001,YES,auto-detected
+2026-12-07T22:16:41.720915,utA2s9qNQ6,NFL Week 13: Will the Houston Texans beat the Pittsburgh Steelers by 3 or more points? ⌐■_■,0.4900000000000001,NO,auto-detected
+2026-12-07T22:16:42.806220,Q2y6tIAnUs,NFL:Will the San Francisco 49ers finish the 2026 NFL regular season with a win record equivalent to 10.5 wins or better?,0.766547581844831,YES,auto-detected
+2026-12-07T22:16:44.075829,99gLAZR9E6,NFL Week 13: Will the Chicago Bears beat the Jacksonville Jaguars by 4 or more points? ⌐■_■,0.44999999999999996,YES,auto-detected
+2026-12-07T22:16:44.789577,P0hSUUSyOZ,NFL Week 13: Will the San Francisco 49ers beat the New York Giants by 6 or more points? ⌐■_■,0.5999999999999998,YES,auto-detected
