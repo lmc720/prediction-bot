@@ -471,3 +471,5 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-08T21:00:01.811155,U0RCcU8E5h,NFL Week 13: Will the Seattle Seahawks beat the Dallas Cowboys by 7 or more points? ⌐■_■,0.5,YES,auto-detected
 2026-12-08T21:00:10.228974,LUldR2LQON,Will any game during week 13 of the 2026 NFL season end in a scorigami?,0.09918558709217715,NO,auto-detected
 2026-12-08T21:00:22.222087,29tECPsyUp,NFL Week 13: Amon Ra St. Brown > 20.0 Fantasy Points? (Full PPR Scoring),0.4756242568370988,NO,auto-detected
+2026-12-09T23:46:10.652709,QZNOhCdntg,NBA Cup Semifinals: Will San Antonio Spurs beat Memphis Grizzlies by 9 or more points? ⌐■_■,0.49,YES,auto-detected
+2026-12-09T23:46:13.357010,g0dclINQ5S,Will the Boston Celtics reach the 2026 NBA Cup championship game?,0.6500000000000002,YES,auto-detected
