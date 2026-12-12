@@ -474,3 +474,17 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-09T23:46:10.652709,QZNOhCdntg,NBA Cup Semifinals: Will San Antonio Spurs beat Memphis Grizzlies by 9 or more points? ⌐■_■,0.49,YES,auto-detected
 2026-12-09T23:46:13.357010,g0dclINQ5S,Will the Boston Celtics reach the 2026 NBA Cup championship game?,0.6500000000000002,YES,auto-detected
 2026-12-11T02:10:25.151138,dEEtQIdgSR,Lask defeat Fenerbahçe ?,0.314931692641117,NO,auto-detected
+2026-12-12T01:59:13.473076,8pQdgcEg2O,NFL Week 14: Will Minnesota Vikings beat New England Patriots by 6 or more points? ⌐■_■,0.45999999999999996,NO,auto-detected
+2026-12-12T01:59:14.415701,Nz6u8s9yqU,NBA: Will the Denver Nuggets beat the Golden State Warriors by 2 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:15.388057,2PzCsCAdLR,NBA: Will the Los Angeles Lakers beat the Utah Jazz by 7 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:17.770650,gPPqy0QpR9,NBA: Will the Philadelphia 76ers beat the Detroit Pistons by 6 or more points? ⌐■■,0.47000000000000003,NO,auto-detected
+2026-12-12T01:59:18.677214,LLNzSqS8tO,NBA: Will the Minnesota Timberwolves beat the Sacramento Kings by 10 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:20.241518,IEu5NnOOUE,NBA: Will the Miami Heat beat the Cleveland Cavaliers by 2 or more points? ⌐■■,0.5,YES,auto-detected
+2026-12-12T01:59:21.496299,LqydgEpAZg,NBA: Will the Toronto Raptors beat the Milwaukee Bucks by 7 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:22.244913,yzOL9p6Z5s,NBA: Will the Oklahoma City Thunder beat the Phoenix Suns by 4 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:25.216401,EP2ngcsyQR,NBA: Will the Brooklyn Nets beat the New Orleans Pelicans by 2 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:25.402038,0Q0EQAIl6n,NBA: Will the Dallas Mavericks beat the Portland Trail Blazers by 2 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:25.788277,RAN9QCpAlZ,NBA: Will Indiana Pacers beat Washington Wizards by 5 or more points? ⌐■_■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:27.952024,O5NUNRqnLO,NBA: Will the Orlando Magic beat the Chicago Bulls by 9 or more points? ⌐■■,0.5100000000000001,NO,auto-detected
+2026-12-12T01:59:29.070804,8A5CA0LSCl,NBA: Will the Houston Rockets beat the Los Angeles Clippers by 10 or more points? ⌐■■,0.5,CANCEL,auto-detected
+2026-12-12T01:59:29.266250,EN6QOZCA8L,NBA: Will the New York Knicks beat the Charlotte Hornets by 6 or more points? ⌐■■,0.46000000000000013,YES,auto-detected
