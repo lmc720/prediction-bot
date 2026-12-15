@@ -493,3 +493,14 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-14T00:18:31.832833,RCNZLus0EC,EPL: Will Nottingham Forest beat Sunderland? ⌐■_■,0.45,CANCEL,auto-detected
 2026-12-14T00:18:32.192040,950sZtl2qg,EPL: Will Arsenal beat AFC Bournemouth with no red cards shown? ⌐■_■,0.55,CANCEL,auto-detected
 2026-12-14T00:18:34.893731,ZAyEZ0l6ER,EPL: Will Brighton & Hove Albion beat Everton? ⌐■_■,0.5150453493936492,YES,auto-detected
+2026-12-15T05:51:50.077165,ndds50sdOs,EPL: Will Tottenham Hotspur beat Hull City? ⌐■_■,0.5200000000000001,NO,auto-detected
+2026-12-15T05:51:51.414156,hERQ9IlzIy,NFL Week 14: Will the Detroit Lions beat the Tennessee Titans by 8 or more points? ⌐■_■,0.5599999999999998,NO,auto-detected
+2026-12-15T05:51:51.639376,nQCUPPg6E6,NFL Week 14: Will the Chicago Bears beat the Miami Dolphins by 17 or more points? ⌐■_■,0.52,NO,auto-detected
+2026-12-15T05:51:53.140113,dQUu5CdPqA,Will any game during week 14 of the 2026 NFL season end in a scorigami?,0.99,YES,auto-detected
+2026-12-15T05:51:57.528697,tccUUypszZ,NFL Week 14: Will the Carolina Panthers beat the New Orleans Saints by 6 or more points? ⌐■_■,0.52,YES,auto-detected
+2026-12-15T05:51:57.638340,yd9lph5dS2,NFL Week 14: Will the Denver Broncos beat the New York Jets by 3 or more points? ⌐■_■,0.5300000000000001,NO,auto-detected
+2026-12-15T05:51:59.217294,SZq05O9EgL,NFL Week 14: Will the Kansas City Chiefs beat the Cincinnati Bengals by 2 or more points? ⌐■_■,0.5399999999999999,NO,auto-detected
+2026-12-15T05:52:00.385659,5IzpuIU5Ud,"NFL: Will Jordan Love exceed 3,750 passing yards OR 26 passing touchdowns in the 2026 NFL regular season?",0.8399999999999999,YES,auto-detected
+2026-12-15T05:52:01.294312,nN82thOSh9,NBA: Will the New Orleans Pelicans beat the Sacramento Kings by 5 or more points? ⌐■_■,0.5,YES,auto-detected
+2026-12-15T05:52:02.220405,9zL8sAld02,NFL Week 14: Will Cleveland Browns beat Atlanta Falcons by 4 or more points? ⌐■_■,0.47000000000000003,YES,auto-detected
+2026-12-15T05:52:04.617017,9dIUdCICls,Will at least one NFL or NBA game this weekend (Dec 11–14) have a 4%+ net Kalshi × Polymarket spread?,0.7,YES,auto-detected
