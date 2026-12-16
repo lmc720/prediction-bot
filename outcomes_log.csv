@@ -504,3 +504,4 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-15T05:52:01.294312,nN82thOSh9,NBA: Will the New Orleans Pelicans beat the Sacramento Kings by 5 or more points? ⌐■_■,0.5,YES,auto-detected
 2026-12-15T05:52:02.220405,9zL8sAld02,NFL Week 14: Will Cleveland Browns beat Atlanta Falcons by 4 or more points? ⌐■_■,0.47000000000000003,YES,auto-detected
 2026-12-15T05:52:04.617017,9dIUdCICls,Will at least one NFL or NBA game this weekend (Dec 11–14) have a 4%+ net Kalshi × Polymarket spread?,0.7,YES,auto-detected
+2026-12-16T19:13:20.003446,sO6sU8NgER,Will Tom Brady play in an NFL game again before the end of 2027?,0.033385259701356196,NO,auto-detected
