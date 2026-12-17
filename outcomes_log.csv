@@ -505,3 +505,5 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-15T05:52:02.220405,9zL8sAld02,NFL Week 14: Will Cleveland Browns beat Atlanta Falcons by 4 or more points? ⌐■_■,0.47000000000000003,YES,auto-detected
 2026-12-15T05:52:04.617017,9dIUdCICls,Will at least one NFL or NBA game this weekend (Dec 11–14) have a 4%+ net Kalshi × Polymarket spread?,0.7,YES,auto-detected
 2026-12-16T19:13:20.003446,sO6sU8NgER,Will Tom Brady play in an NFL game again before the end of 2027?,0.033385259701356196,NO,auto-detected
+2026-12-17T15:29:03.438999,p9ScN5PO5R,NBA: Will the Golden State Warriors beat the Indiana Pacers by 2 or more points? ⌐■_■,0.29000000000000004,NO,auto-detected
+2026-12-17T15:29:13.441236,PZPPt9zuPU,Will Paris Saint-Germain (PSG) win the 2026 FIFA Intercontinental Cup?,0.7659435016845972,YES,auto-detected
