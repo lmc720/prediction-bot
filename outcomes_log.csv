@@ -509,3 +509,5 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-17T15:29:13.441236,PZPPt9zuPU,Will Paris Saint-Germain (PSG) win the 2026 FIFA Intercontinental Cup?,0.7659435016845972,YES,auto-detected
 2026-12-18T15:29:19.892272,NNZ9EtAL28,NFL Week 15: Will the San Francisco 49ers beat the Los Angeles Chargers by 12 or more points? ⌐■_■,0.5216795843107043,NO,auto-detected
 2026-12-19T14:48:21.359610,9yIUQlP8tA,Will Vancouver win 2026 MLS Final?,0.75,YES,auto-detected
+2026-12-22T16:18:21.207421,gAtqzPqSIc,Will any game during week 15 of the 2026 NFL season end in a scorigami?,0.06000000000000008,NO,auto-detected
+2026-12-22T16:18:24.390133,Qyl25APCyN,NFL Week 15: Will the Kansas City Chiefs beat the New England Patriots by 11 or more points? ⌐■_■,0.4975062499222646,NO,auto-detected
