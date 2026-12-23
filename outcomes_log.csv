@@ -511,3 +511,4 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-19T14:48:21.359610,9yIUQlP8tA,Will Vancouver win 2026 MLS Final?,0.75,YES,auto-detected
 2026-12-22T16:18:21.207421,gAtqzPqSIc,Will any game during week 15 of the 2026 NFL season end in a scorigami?,0.06000000000000008,NO,auto-detected
 2026-12-22T16:18:24.390133,Qyl25APCyN,NFL Week 15: Will the Kansas City Chiefs beat the New England Patriots by 11 or more points? ⌐■_■,0.4975062499222646,NO,auto-detected
+2026-12-23T16:05:50.710444,tA6Ug9I9dZ,Will the Eagles make the NFL playoffs for the 2026 NFL season?,0.01106931679376843,NO,auto-detected
