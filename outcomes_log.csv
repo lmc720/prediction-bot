@@ -516,3 +516,4 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-25T16:04:48.083994,L6uNUN92Qs,NFL Week 16: Will the Houston Texans beat the Philadelphia Eagles by 7 or more points? ⌐■_■,0.51,NO,auto-detected
 2026-12-26T15:24:25.157464,6ZIUSQZdRh,NFL Week 16: Will the Buffalo Bills beat the Denver Broncos by 4 or more points? ⌐■_■,0.46000000000000013,YES,auto-detected
 2026-12-26T15:24:37.197466,uO2R2RZSCO,NFL Week 16: Will the Chicago Bears beat the Green Bay Packers by 4 or more points? ⌐■_■,0.47,NO,auto-detected
+2026-12-28T19:35:00.623799,guL5dUcuO9,Will the Steelers Lose in a Home Game This NFL Season?,0.9799999999999999,YES,auto-detected
