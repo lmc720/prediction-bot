@@ -520,3 +520,9 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-29T16:52:26.039644,qCRqc9nply,Will any game during week 16 of the 2026 NFL season end in a scorigami?,0.06382068939108679,NO,auto-detected
 2026-12-30T16:41:06.880484,0y8Q8E6Np6,NFL: Will the Green Bay Packers finish 1st or 2nd in the NFC North AND win 10+ games in the 2026–27 regular season?,0.309804215248682,NO,auto-detected
 2026-12-30T16:41:08.154941,Eq58Qs0ZR0,NBA MVP is an immigrant in 2026?,0.9803642533308349,YES,auto-detected
+2026-12-31T16:53:23.789095,5y2PZc6UtU,NBA: Will the Detroit Pistons beat the New Orleans Pelicans by 9 or more points? ⌐■_■,0.5,YES,auto-detected
+2026-12-31T16:53:25.421627,58pgyt0OC2,NBA: Will the New York Knicks beat the Utah Jazz by 5 or more points? ⌐■_■,0.6028444209260695,NO,auto-detected
+2026-12-31T16:53:25.998186,S0PPptdc6A,NBA: Will the Boston Celtics beat the Chicago Bulls by 12 or more points? ⌐■_■,0.6606716828775921,YES,auto-detected
+2026-12-31T16:53:32.606383,dt02yIASUp,NBA: Will the Phoenix Suns beat the Philadelphia 76ers by 4 or more points? ⌐■_■,0.5,CANCEL,auto-detected
+2026-12-31T16:53:39.190443,NuqC9ynqtA,NBA: Will the Houston Rockets beat the Golden State Warriors by 7 or more points? ⌐■_■,0.5,NO,auto-detected
+2026-12-31T16:53:44.362163,AgAgc20sPt,NBA: Will the Toronto Raptors beat the Washington Wizards by 9 or more points? ⌐■_■,0.5,YES,auto-detected
