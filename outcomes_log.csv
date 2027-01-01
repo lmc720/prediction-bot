@@ -526,3 +526,13 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2026-12-31T16:53:32.606383,dt02yIASUp,NBA: Will the Phoenix Suns beat the Philadelphia 76ers by 4 or more points? ⌐■_■,0.5,CANCEL,auto-detected
 2026-12-31T16:53:39.190443,NuqC9ynqtA,NBA: Will the Houston Rockets beat the Golden State Warriors by 7 or more points? ⌐■_■,0.5,NO,auto-detected
 2026-12-31T16:53:44.362163,AgAgc20sPt,NBA: Will the Toronto Raptors beat the Washington Wizards by 9 or more points? ⌐■_■,0.5,YES,auto-detected
+2027-01-01T16:59:12.945646,R6Z6OCngph,NBA: Will the Los Angeles Lakers beat the New Orleans Pelicans by 7 or more points? ⌐■_■,0.5,NO,auto-detected
+2027-01-01T16:59:13.307314,nSQS06Z2qN,NBA: Will the Minnesota Timberwolves beat the Denver Nuggets by 2 or more points? ⌐■_■,0.42999999999999994,NO,auto-detected
+2027-01-01T16:59:15.695529,UtpQuRzUQ8,NBA: Will the Atlanta Hawks beat the Milwaukee Bucks by 11 or more points? ⌐■_■,0.5100000000000001,YES,auto-detected
+2027-01-01T16:59:16.733883,5AhA8cyy90,NBA: Will the San Antonio Spurs beat the Charlotte Hornets by 4 or more points? ⌐■_■,0.69,YES,auto-detected
+2027-01-01T16:59:16.999510,c9QquAdlQs,NBA: Will the Oklahoma City Thunder beat the Miami Heat by 3 or more points? ⌐■_■,0.4900000000000001,YES,auto-detected
+2027-01-01T16:59:19.780266,tA6LltAtqs,NBA: Will the New York Knicks beat the Phoenix Suns by 2 or more points? ⌐■_■,0.4708984742889432,NO,auto-detected
+2027-01-01T16:59:21.229055,CPlucC5zuI,NBA: Will the Cleveland Cavaliers beat the LA Clippers by 7 or more points? ⌐■_■,0.99,YES,auto-detected
+2027-01-01T16:59:23.700027,qNEqZh8yyn,NFL Week 17: Will the Cincinnati Bengals beat the Baltimore Ravens by 11 or more points? ⌐■_■,0.5100000000000001,NO,auto-detected
+2027-01-01T16:59:33.092466,2tSQARcsEn,NBA: Will the Indiana Pacers beat the Orlando Magic by 2 or more points? ⌐■_■,0.51,NO,auto-detected
+2027-01-01T16:59:34.381387,gulL8ZcNnp,NBA: Will the Brooklyn Nets beat the Sacramento Kings by 4 or more points? ⌐■_■,0.5599999999999999,YES,auto-detected
