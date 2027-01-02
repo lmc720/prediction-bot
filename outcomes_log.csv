@@ -536,3 +536,9 @@ date_logged,market_id,question,market_probability,actual_outcome,notes
 2027-01-01T16:59:23.700027,qNEqZh8yyn,NFL Week 17: Will the Cincinnati Bengals beat the Baltimore Ravens by 11 or more points? ⌐■_■,0.5100000000000001,NO,auto-detected
 2027-01-01T16:59:33.092466,2tSQARcsEn,NBA: Will the Indiana Pacers beat the Orlando Magic by 2 or more points? ⌐■_■,0.51,NO,auto-detected
 2027-01-01T16:59:34.381387,gulL8ZcNnp,NBA: Will the Brooklyn Nets beat the Sacramento Kings by 4 or more points? ⌐■_■,0.5599999999999999,YES,auto-detected
+2027-01-02T15:55:19.745124,AQAqOts5n2,NBA: Will the Houston Rockets beat the Dallas Mavericks by 15 or more points? ⌐■_■,0.44999999999999996,NO,auto-detected
+2027-01-02T15:55:21.600099,nU5ppd9P2t,Will the Jets make the playoffs in the 2026 NFL season?,0.009999999999999998,NO,auto-detected
+2027-01-02T15:55:21.960418,UQCp9nZSZ9,NBA: Will the Detroit Pistons beat the Orlando Magic by 8 or more points? ⌐■_■,0.4699999999999999,YES,auto-detected
+2027-01-02T15:55:26.614098,2QRSStISO6,NBA: Will the Toronto Raptors beat the LA Clippers by 9 or more points? ⌐■_■,0.54,YES,auto-detected
+2027-01-02T15:55:27.549259,zhd2U8C0lz,EPL: Will Leeds United beat Everton? ⌐■_■,0.5346668189210435,YES,auto-detected
+2027-01-02T15:55:31.621103,09SNqhUARu,NBA: Will the Philadelphia 76ers beat the Milwaukee Bucks by 12 or more points? ⌐■_■,0.5,YES,auto-detected
